@@ -7,7 +7,7 @@ dependencies:
     - filter.format.basic_html
     - node.type.job
   module:
-    - text
+    - text_with_summary
 id: node.job.body
 field_name: body
 entity_type: node

@@ -16,7 +16,7 @@ dependencies:
     - field.field.node.job.field_specific_job_functions
     - node.type.job
   module:
-    - text
+    - text_with_summary
     - user
 id: node.job.teaser
 targetEntityType: node

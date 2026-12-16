@@ -35,7 +35,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<a id target rel class="ck-anchor" name hreflang href> <br> <p> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <cite> <dl> <dt> <dd> <blockquote cite> <ul type> <ol start type> <strong> <em> <code> <li> <hr> <table> <tr> <td rowspan colspan> <th rowspan colspan> <thead> <tbody> <tfoot> <caption> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <a name>'
+      allowed_html: '<a id target rel class="ck-anchor" name hreflang href> <a name> <blockquote cite> <br> <caption> <cite> <code> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <hr> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <li> <ol start type> <p> <strong> <table> <tbody> <td rowspan colspan> <tfoot> <th rowspan colspan> <thead> <tr> <ul type>'
       filter_html_help: false
       filter_html_nofollow: false
   filter_html_image_secure:

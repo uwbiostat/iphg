@@ -33,8 +33,7 @@
         "drupal/simple_menu_icons": "^3.1",
         "drupal/toc_api": "^2.0",
         "drupal/toc_filter": "^2.1",
-        "drush/drush": "^13",
-        "twig/twig": "3.28.*"
+        "drush/drush": "^13"
     },
     "conflict": {
         "drupal/drupal": "*"

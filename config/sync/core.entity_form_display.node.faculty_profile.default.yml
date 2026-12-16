@@ -19,7 +19,7 @@ dependencies:
     - image
     - link
     - path
-    - text
+    - text_with_summary
 id: node.faculty_profile.default
 targetEntityType: node
 bundle: faculty_profile

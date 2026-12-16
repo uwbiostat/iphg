@@ -19,6 +19,7 @@ dependencies:
     - datetime_range
     - path
     - text
+    - text_with_summary
 id: node.job.default
 targetEntityType: node
 bundle: job

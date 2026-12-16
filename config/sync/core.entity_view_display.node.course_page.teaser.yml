@@ -16,7 +16,7 @@ dependencies:
     - field.field.node.course_page.field_short_course_name
     - node.type.course_page
   module:
-    - text
+    - text_with_summary
     - user
 id: node.course_page.teaser
 targetEntityType: node

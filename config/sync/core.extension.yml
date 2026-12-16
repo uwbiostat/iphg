@@ -43,11 +43,13 @@ module:
   search: 0
   search_help: 0
   search_node: 0
+  search_user: 0
   shortcut: 0
   simple_menu_icons: 0
   system: 0
   taxonomy: 0
   text: 0
+  text_with_summary: 0
   toc_api: 0
   toc_filter: 0
   token: 0

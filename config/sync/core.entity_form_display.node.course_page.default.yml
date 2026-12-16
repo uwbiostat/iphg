@@ -19,6 +19,7 @@ dependencies:
     - link
     - path
     - text
+    - text_with_summary
 id: node.course_page.default
 targetEntityType: node
 bundle: course_page
